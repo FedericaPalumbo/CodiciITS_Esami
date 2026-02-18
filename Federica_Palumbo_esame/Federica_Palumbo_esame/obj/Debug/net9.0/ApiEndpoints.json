@@ -1,0 +1,417 @@
+[
+  {
+    "ContainingType": "Federica_Palumbo_esame.Controllers.ClientiController",
+    "Method": "PutAggiornaCliente",
+    "RelativePath": "clienti/aggiornaCliente",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "Federica_Palumbo_esame.Classi.RequestAggiornaCliente",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "Federica_Palumbo_esame.Classi.ResponseAggiornaCliente",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "Federica_Palumbo_esame.Controllers.ClientiController",
+    "Method": "GetCliente",
+    "RelativePath": "clienti/cliente",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "ClienteID",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "Federica_Palumbo_esame.Classi.ResponseCliente",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "Federica_Palumbo_esame.Controllers.ClientiController",
+    "Method": "GetCodiceFiscale",
+    "RelativePath": "clienti/codiceFiscale",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "clienteID",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "Federica_Palumbo_esame.Classi.ResponseCodiceFiscale",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "Federica_Palumbo_esame.Controllers.ClientiController",
+    "Method": "DeleteEliminaCliente",
+    "RelativePath": "clienti/eliminaCliente",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "Federica_Palumbo_esame.Classi.RequestEliminaCliente",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "Federica_Palumbo_esame.Classi.ResponseEliminaCliente",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "Federica_Palumbo_esame.Controllers.ClientiController",
+    "Method": "PostInserisciCliente",
+    "RelativePath": "clienti/inserisciCliente",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "Federica_Palumbo_esame.Classi.RequestInserisciCliente",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "Federica_Palumbo_esame.Classi.ResponseInserisciCliente",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "Federica_Palumbo_esame.Controllers.ClientiController",
+    "Method": "GetListaClienti",
+    "RelativePath": "clienti/listaClienti",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "Federica_Palumbo_esame.Classi.ResponseListaClienti",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "Federica_Palumbo_esame.Controllers.ClientiController",
+    "Method": "GetNumeroClientiProvincia",
+    "RelativePath": "clienti/numeroClientiProvincia",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "provincia",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "Federica_Palumbo_esame.Classi.ResponseNumeroClientiPerProvincia",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "Federica_Palumbo_esame.Controllers.ClientiController",
+    "Method": "GetClientiPerCognome",
+    "RelativePath": "clienti/ricercaPerCognome",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "testo",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "Federica_Palumbo_esame.Classi.ResponseCognome",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "Federica_Palumbo_esame.Controllers.TicketController",
+    "Method": "PutAggiornaTicket",
+    "RelativePath": "tickets/aggiornaTicket",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "Federica_Palumbo_esame.Classi.RequestAggiornaTicket",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "Federica_Palumbo_esame.Classi.ResponseAggiornaTicket",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "Federica_Palumbo_esame.Controllers.TicketController",
+    "Method": "PostConteggioTicketPerPeriodo",
+    "RelativePath": "tickets/conteggioTicketPerPeriodo",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "Federica_Palumbo_esame.Classi.RequestConteggioTicket",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "Federica_Palumbo_esame.Classi.ResponseConteggioTicket",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "Federica_Palumbo_esame.Controllers.TicketController",
+    "Method": "GetTicket",
+    "RelativePath": "tickets/dettaglioTicket",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "ticketID",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "Federica_Palumbo_esame.Classi.ResponseTicket",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "Federica_Palumbo_esame.Controllers.TicketController",
+    "Method": "DeleteEliminaTicket",
+    "RelativePath": "tickets/eliminaTicket",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "Federica_Palumbo_esame.Classi.RequestEliminaTicket",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "Federica_Palumbo_esame.Classi.ResponseEliminaTicket",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "Federica_Palumbo_esame.Controllers.TicketController",
+    "Method": "PostInserisciTicket",
+    "RelativePath": "tickets/inserisciTicket",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "Federica_Palumbo_esame.Classi.RequestInserisciTicket",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "Federica_Palumbo_esame.Classi.ResponseInserisciTicket",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "Federica_Palumbo_esame.Controllers.TicketController",
+    "Method": "GetListaTicketCliente",
+    "RelativePath": "tickets/listaTicketCliente",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "clienteID",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "Federica_Palumbo_esame.Classi.ResponseListaTicketCliente",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "Federica_Palumbo_esame.Controllers.TicketController",
+    "Method": "GetTicketPerStatoEData",
+    "RelativePath": "tickets/ricercaPerStatoEData",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dataMin",
+        "Type": "System.DateTime",
+        "IsRequired": false
+      },
+      {
+        "Name": "dataMax",
+        "Type": "System.DateTime",
+        "IsRequired": false
+      },
+      {
+        "Name": "statoInput",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "Federica_Palumbo_esame.Classi.ResponseListaTicket",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "Federica_Palumbo_esame.Controllers.WeatherForecastController",
+    "Method": "Get",
+    "RelativePath": "WeatherForecast",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.IEnumerable\u00601[[Federica_Palumbo_esame.WeatherForecast, Federica_Palumbo_esame, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ],
+    "EndpointName": "GetWeatherForecast"
+  }
+]

@@ -1,0 +1,6 @@
+@Federica_Palumbo_esame_HostAddress = http://localhost:5218
+
+GET {{Federica_Palumbo_esame_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

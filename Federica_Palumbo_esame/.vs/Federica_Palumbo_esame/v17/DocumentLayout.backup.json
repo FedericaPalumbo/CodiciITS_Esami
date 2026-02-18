@@ -1,0 +1,515 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\palumbo_f\\Desktop\\esercizi_c#\\Federica_Palumbo_esame\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{77A22AA5-E024-47A6-87A1-C63B752C1039}|Federica_Palumbo_esame\\Federica_Palumbo_esame.csproj|c:\\users\\palumbo_f\\desktop\\esercizi_c#\\federica_palumbo_esame\\federica_palumbo_esame\\controllers\\clienticontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{77A22AA5-E024-47A6-87A1-C63B752C1039}|Federica_Palumbo_esame\\Federica_Palumbo_esame.csproj|solutionrelative:federica_palumbo_esame\\controllers\\clienticontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{77A22AA5-E024-47A6-87A1-C63B752C1039}|Federica_Palumbo_esame\\Federica_Palumbo_esame.csproj|c:\\users\\palumbo_f\\desktop\\esercizi_c#\\federica_palumbo_esame\\federica_palumbo_esame\\controllers\\ticketcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{77A22AA5-E024-47A6-87A1-C63B752C1039}|Federica_Palumbo_esame\\Federica_Palumbo_esame.csproj|solutionrelative:federica_palumbo_esame\\controllers\\ticketcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{77A22AA5-E024-47A6-87A1-C63B752C1039}|Federica_Palumbo_esame\\Federica_Palumbo_esame.csproj|c:\\users\\palumbo_f\\desktop\\esercizi_c#\\federica_palumbo_esame\\federica_palumbo_esame\\classi\\responseticket.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{77A22AA5-E024-47A6-87A1-C63B752C1039}|Federica_Palumbo_esame\\Federica_Palumbo_esame.csproj|solutionrelative:federica_palumbo_esame\\classi\\responseticket.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{77A22AA5-E024-47A6-87A1-C63B752C1039}|Federica_Palumbo_esame\\Federica_Palumbo_esame.csproj|c:\\users\\palumbo_f\\desktop\\esercizi_c#\\federica_palumbo_esame\\federica_palumbo_esame\\classi\\ticket.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{77A22AA5-E024-47A6-87A1-C63B752C1039}|Federica_Palumbo_esame\\Federica_Palumbo_esame.csproj|solutionrelative:federica_palumbo_esame\\classi\\ticket.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{77A22AA5-E024-47A6-87A1-C63B752C1039}|Federica_Palumbo_esame\\Federica_Palumbo_esame.csproj|c:\\users\\palumbo_f\\desktop\\esercizi_c#\\federica_palumbo_esame\\federica_palumbo_esame\\classi\\responselistaticket.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{77A22AA5-E024-47A6-87A1-C63B752C1039}|Federica_Palumbo_esame\\Federica_Palumbo_esame.csproj|solutionrelative:federica_palumbo_esame\\classi\\responselistaticket.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{77A22AA5-E024-47A6-87A1-C63B752C1039}|Federica_Palumbo_esame\\Federica_Palumbo_esame.csproj|c:\\users\\palumbo_f\\desktop\\esercizi_c#\\federica_palumbo_esame\\federica_palumbo_esame\\classi\\responselistaticketcliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{77A22AA5-E024-47A6-87A1-C63B752C1039}|Federica_Palumbo_esame\\Federica_Palumbo_esame.csproj|solutionrelative:federica_palumbo_esame\\classi\\responselistaticketcliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{77A22AA5-E024-47A6-87A1-C63B752C1039}|Federica_Palumbo_esame\\Federica_Palumbo_esame.csproj|c:\\users\\palumbo_f\\desktop\\esercizi_c#\\federica_palumbo_esame\\federica_palumbo_esame\\classi\\responselistaclienti.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{77A22AA5-E024-47A6-87A1-C63B752C1039}|Federica_Palumbo_esame\\Federica_Palumbo_esame.csproj|solutionrelative:federica_palumbo_esame\\classi\\responselistaclienti.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{77A22AA5-E024-47A6-87A1-C63B752C1039}|Federica_Palumbo_esame\\Federica_Palumbo_esame.csproj|c:\\users\\palumbo_f\\desktop\\esercizi_c#\\federica_palumbo_esame\\federica_palumbo_esame\\classi\\responseconteggioticket.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{77A22AA5-E024-47A6-87A1-C63B752C1039}|Federica_Palumbo_esame\\Federica_Palumbo_esame.csproj|solutionrelative:federica_palumbo_esame\\classi\\responseconteggioticket.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{77A22AA5-E024-47A6-87A1-C63B752C1039}|Federica_Palumbo_esame\\Federica_Palumbo_esame.csproj|c:\\users\\palumbo_f\\desktop\\esercizi_c#\\federica_palumbo_esame\\federica_palumbo_esame\\classi\\responsecognome.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{77A22AA5-E024-47A6-87A1-C63B752C1039}|Federica_Palumbo_esame\\Federica_Palumbo_esame.csproj|solutionrelative:federica_palumbo_esame\\classi\\responsecognome.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{77A22AA5-E024-47A6-87A1-C63B752C1039}|Federica_Palumbo_esame\\Federica_Palumbo_esame.csproj|c:\\users\\palumbo_f\\desktop\\esercizi_c#\\federica_palumbo_esame\\federica_palumbo_esame\\classi\\responsecodicefiscale.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{77A22AA5-E024-47A6-87A1-C63B752C1039}|Federica_Palumbo_esame\\Federica_Palumbo_esame.csproj|solutionrelative:federica_palumbo_esame\\classi\\responsecodicefiscale.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{77A22AA5-E024-47A6-87A1-C63B752C1039}|Federica_Palumbo_esame\\Federica_Palumbo_esame.csproj|c:\\users\\palumbo_f\\desktop\\esercizi_c#\\federica_palumbo_esame\\federica_palumbo_esame\\classi\\requestconteggioticket.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{77A22AA5-E024-47A6-87A1-C63B752C1039}|Federica_Palumbo_esame\\Federica_Palumbo_esame.csproj|solutionrelative:federica_palumbo_esame\\classi\\requestconteggioticket.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{77A22AA5-E024-47A6-87A1-C63B752C1039}|Federica_Palumbo_esame\\Federica_Palumbo_esame.csproj|c:\\users\\palumbo_f\\desktop\\esercizi_c#\\federica_palumbo_esame\\federica_palumbo_esame\\classi\\responseeliminaticket.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{77A22AA5-E024-47A6-87A1-C63B752C1039}|Federica_Palumbo_esame\\Federica_Palumbo_esame.csproj|solutionrelative:federica_palumbo_esame\\classi\\responseeliminaticket.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{77A22AA5-E024-47A6-87A1-C63B752C1039}|Federica_Palumbo_esame\\Federica_Palumbo_esame.csproj|c:\\users\\palumbo_f\\desktop\\esercizi_c#\\federica_palumbo_esame\\federica_palumbo_esame\\classi\\requesteliminaticket.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{77A22AA5-E024-47A6-87A1-C63B752C1039}|Federica_Palumbo_esame\\Federica_Palumbo_esame.csproj|solutionrelative:federica_palumbo_esame\\classi\\requesteliminaticket.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{77A22AA5-E024-47A6-87A1-C63B752C1039}|Federica_Palumbo_esame\\Federica_Palumbo_esame.csproj|c:\\users\\palumbo_f\\desktop\\esercizi_c#\\federica_palumbo_esame\\federica_palumbo_esame\\classi\\responseaggiornaticket.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{77A22AA5-E024-47A6-87A1-C63B752C1039}|Federica_Palumbo_esame\\Federica_Palumbo_esame.csproj|solutionrelative:federica_palumbo_esame\\classi\\responseaggiornaticket.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{77A22AA5-E024-47A6-87A1-C63B752C1039}|Federica_Palumbo_esame\\Federica_Palumbo_esame.csproj|c:\\users\\palumbo_f\\desktop\\esercizi_c#\\federica_palumbo_esame\\federica_palumbo_esame\\classi\\requestaggiornaticket.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{77A22AA5-E024-47A6-87A1-C63B752C1039}|Federica_Palumbo_esame\\Federica_Palumbo_esame.csproj|solutionrelative:federica_palumbo_esame\\classi\\requestaggiornaticket.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{77A22AA5-E024-47A6-87A1-C63B752C1039}|Federica_Palumbo_esame\\Federica_Palumbo_esame.csproj|c:\\users\\palumbo_f\\desktop\\esercizi_c#\\federica_palumbo_esame\\federica_palumbo_esame\\classi\\responseinserisciticket.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{77A22AA5-E024-47A6-87A1-C63B752C1039}|Federica_Palumbo_esame\\Federica_Palumbo_esame.csproj|solutionrelative:federica_palumbo_esame\\classi\\responseinserisciticket.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{77A22AA5-E024-47A6-87A1-C63B752C1039}|Federica_Palumbo_esame\\Federica_Palumbo_esame.csproj|c:\\users\\palumbo_f\\desktop\\esercizi_c#\\federica_palumbo_esame\\federica_palumbo_esame\\classi\\requestinserisciticket.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{77A22AA5-E024-47A6-87A1-C63B752C1039}|Federica_Palumbo_esame\\Federica_Palumbo_esame.csproj|solutionrelative:federica_palumbo_esame\\classi\\requestinserisciticket.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{77A22AA5-E024-47A6-87A1-C63B752C1039}|Federica_Palumbo_esame\\Federica_Palumbo_esame.csproj|c:\\users\\palumbo_f\\desktop\\esercizi_c#\\federica_palumbo_esame\\federica_palumbo_esame\\classi\\requesteliminacliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{77A22AA5-E024-47A6-87A1-C63B752C1039}|Federica_Palumbo_esame\\Federica_Palumbo_esame.csproj|solutionrelative:federica_palumbo_esame\\classi\\requesteliminacliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{77A22AA5-E024-47A6-87A1-C63B752C1039}|Federica_Palumbo_esame\\Federica_Palumbo_esame.csproj|c:\\users\\palumbo_f\\desktop\\esercizi_c#\\federica_palumbo_esame\\federica_palumbo_esame\\classi\\responsenumeroclientiperprovincia.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{77A22AA5-E024-47A6-87A1-C63B752C1039}|Federica_Palumbo_esame\\Federica_Palumbo_esame.csproj|solutionrelative:federica_palumbo_esame\\classi\\responsenumeroclientiperprovincia.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{77A22AA5-E024-47A6-87A1-C63B752C1039}|Federica_Palumbo_esame\\Federica_Palumbo_esame.csproj|c:\\users\\palumbo_f\\desktop\\esercizi_c#\\federica_palumbo_esame\\federica_palumbo_esame\\classi\\responsecliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{77A22AA5-E024-47A6-87A1-C63B752C1039}|Federica_Palumbo_esame\\Federica_Palumbo_esame.csproj|solutionrelative:federica_palumbo_esame\\classi\\responsecliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{77A22AA5-E024-47A6-87A1-C63B752C1039}|Federica_Palumbo_esame\\Federica_Palumbo_esame.csproj|c:\\users\\palumbo_f\\desktop\\esercizi_c#\\federica_palumbo_esame\\federica_palumbo_esame\\classi\\responseinseriscicliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{77A22AA5-E024-47A6-87A1-C63B752C1039}|Federica_Palumbo_esame\\Federica_Palumbo_esame.csproj|solutionrelative:federica_palumbo_esame\\classi\\responseinseriscicliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{77A22AA5-E024-47A6-87A1-C63B752C1039}|Federica_Palumbo_esame\\Federica_Palumbo_esame.csproj|c:\\users\\palumbo_f\\desktop\\esercizi_c#\\federica_palumbo_esame\\federica_palumbo_esame\\classi\\requestinseriscicliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{77A22AA5-E024-47A6-87A1-C63B752C1039}|Federica_Palumbo_esame\\Federica_Palumbo_esame.csproj|solutionrelative:federica_palumbo_esame\\classi\\requestinseriscicliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{77A22AA5-E024-47A6-87A1-C63B752C1039}|Federica_Palumbo_esame\\Federica_Palumbo_esame.csproj|c:\\users\\palumbo_f\\desktop\\esercizi_c#\\federica_palumbo_esame\\federica_palumbo_esame\\classi\\responseeliminacliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{77A22AA5-E024-47A6-87A1-C63B752C1039}|Federica_Palumbo_esame\\Federica_Palumbo_esame.csproj|solutionrelative:federica_palumbo_esame\\classi\\responseeliminacliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{77A22AA5-E024-47A6-87A1-C63B752C1039}|Federica_Palumbo_esame\\Federica_Palumbo_esame.csproj|c:\\users\\palumbo_f\\desktop\\esercizi_c#\\federica_palumbo_esame\\federica_palumbo_esame\\classi\\requestaggiornacliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{77A22AA5-E024-47A6-87A1-C63B752C1039}|Federica_Palumbo_esame\\Federica_Palumbo_esame.csproj|solutionrelative:federica_palumbo_esame\\classi\\requestaggiornacliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{77A22AA5-E024-47A6-87A1-C63B752C1039}|Federica_Palumbo_esame\\Federica_Palumbo_esame.csproj|c:\\users\\palumbo_f\\desktop\\esercizi_c#\\federica_palumbo_esame\\federica_palumbo_esame\\classi\\cliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{77A22AA5-E024-47A6-87A1-C63B752C1039}|Federica_Palumbo_esame\\Federica_Palumbo_esame.csproj|solutionrelative:federica_palumbo_esame\\classi\\cliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{77A22AA5-E024-47A6-87A1-C63B752C1039}|Federica_Palumbo_esame\\Federica_Palumbo_esame.csproj|c:\\users\\palumbo_f\\desktop\\esercizi_c#\\federica_palumbo_esame\\federica_palumbo_esame\\classi\\responseaggiornacliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{77A22AA5-E024-47A6-87A1-C63B752C1039}|Federica_Palumbo_esame\\Federica_Palumbo_esame.csproj|solutionrelative:federica_palumbo_esame\\classi\\responseaggiornacliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{77A22AA5-E024-47A6-87A1-C63B752C1039}|Federica_Palumbo_esame\\Federica_Palumbo_esame.csproj|c:\\users\\palumbo_f\\desktop\\esercizi_c#\\federica_palumbo_esame\\federica_palumbo_esame\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{77A22AA5-E024-47A6-87A1-C63B752C1039}|Federica_Palumbo_esame\\Federica_Palumbo_esame.csproj|solutionrelative:federica_palumbo_esame\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{77A22AA5-E024-47A6-87A1-C63B752C1039}|Federica_Palumbo_esame\\Federica_Palumbo_esame.csproj|c:\\users\\palumbo_f\\desktop\\esercizi_c#\\federica_palumbo_esame\\federica_palumbo_esame\\federica_palumbo_esame.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{77A22AA5-E024-47A6-87A1-C63B752C1039}|Federica_Palumbo_esame\\Federica_Palumbo_esame.csproj|solutionrelative:federica_palumbo_esame\\federica_palumbo_esame.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{77A22AA5-E024-47A6-87A1-C63B752C1039}|Federica_Palumbo_esame\\Federica_Palumbo_esame.csproj|c:\\users\\palumbo_f\\desktop\\esercizi_c#\\federica_palumbo_esame\\federica_palumbo_esame\\weatherforecast.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{77A22AA5-E024-47A6-87A1-C63B752C1039}|Federica_Palumbo_esame\\Federica_Palumbo_esame.csproj|solutionrelative:federica_palumbo_esame\\weatherforecast.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ResponseListaTicket.cs",
+              "DocumentMoniker": "C:\\Users\\palumbo_f\\Desktop\\esercizi_c#\\Federica_Palumbo_esame\\Federica_Palumbo_esame\\Classi\\ResponseListaTicket.cs",
+              "RelativeDocumentMoniker": "Federica_Palumbo_esame\\Classi\\ResponseListaTicket.cs",
+              "ToolTip": "C:\\Users\\palumbo_f\\Desktop\\esercizi_c#\\Federica_Palumbo_esame\\Federica_Palumbo_esame\\Classi\\ResponseListaTicket.cs",
+              "RelativeToolTip": "Federica_Palumbo_esame\\Classi\\ResponseListaTicket.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-07T15:03:33.84Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "TicketController.cs",
+              "DocumentMoniker": "C:\\Users\\palumbo_f\\Desktop\\esercizi_c#\\Federica_Palumbo_esame\\Federica_Palumbo_esame\\Controllers\\TicketController.cs",
+              "RelativeDocumentMoniker": "Federica_Palumbo_esame\\Controllers\\TicketController.cs",
+              "ToolTip": "C:\\Users\\palumbo_f\\Desktop\\esercizi_c#\\Federica_Palumbo_esame\\Federica_Palumbo_esame\\Controllers\\TicketController.cs",
+              "RelativeToolTip": "Federica_Palumbo_esame\\Controllers\\TicketController.cs",
+              "ViewState": "AgIAAMkBAAAAAAAAAAAwwNsBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-07T11:16:10.986Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ClientiController.cs",
+              "DocumentMoniker": "C:\\Users\\palumbo_f\\Desktop\\esercizi_c#\\Federica_Palumbo_esame\\Federica_Palumbo_esame\\Controllers\\ClientiController.cs",
+              "RelativeDocumentMoniker": "Federica_Palumbo_esame\\Controllers\\ClientiController.cs",
+              "ToolTip": "C:\\Users\\palumbo_f\\Desktop\\esercizi_c#\\Federica_Palumbo_esame\\Federica_Palumbo_esame\\Controllers\\ClientiController.cs",
+              "RelativeToolTip": "Federica_Palumbo_esame\\Controllers\\ClientiController.cs",
+              "ViewState": "AgIAAEkCAAAAAAAAAAAAAFgCAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-07T09:02:11.646Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ResponseConteggioTicket.cs",
+              "DocumentMoniker": "C:\\Users\\palumbo_f\\Desktop\\esercizi_c#\\Federica_Palumbo_esame\\Federica_Palumbo_esame\\Classi\\ResponseConteggioTicket.cs",
+              "RelativeDocumentMoniker": "Federica_Palumbo_esame\\Classi\\ResponseConteggioTicket.cs",
+              "ToolTip": "C:\\Users\\palumbo_f\\Desktop\\esercizi_c#\\Federica_Palumbo_esame\\Federica_Palumbo_esame\\Classi\\ResponseConteggioTicket.cs",
+              "RelativeToolTip": "Federica_Palumbo_esame\\Classi\\ResponseConteggioTicket.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-07T11:59:17.905Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ResponseListaClienti.cs",
+              "DocumentMoniker": "C:\\Users\\palumbo_f\\Desktop\\esercizi_c#\\Federica_Palumbo_esame\\Federica_Palumbo_esame\\Classi\\ResponseListaClienti.cs",
+              "RelativeDocumentMoniker": "Federica_Palumbo_esame\\Classi\\ResponseListaClienti.cs",
+              "ToolTip": "C:\\Users\\palumbo_f\\Desktop\\esercizi_c#\\Federica_Palumbo_esame\\Federica_Palumbo_esame\\Classi\\ResponseListaClienti.cs",
+              "RelativeToolTip": "Federica_Palumbo_esame\\Classi\\ResponseListaClienti.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-07T09:05:59.372Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Ticket.cs",
+              "DocumentMoniker": "C:\\Users\\palumbo_f\\Desktop\\esercizi_c#\\Federica_Palumbo_esame\\Federica_Palumbo_esame\\Classi\\Ticket.cs",
+              "RelativeDocumentMoniker": "Federica_Palumbo_esame\\Classi\\Ticket.cs",
+              "ToolTip": "C:\\Users\\palumbo_f\\Desktop\\esercizi_c#\\Federica_Palumbo_esame\\Federica_Palumbo_esame\\Classi\\Ticket.cs",
+              "RelativeToolTip": "Federica_Palumbo_esame\\Classi\\Ticket.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-07T08:58:36.885Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ResponseTicket.cs",
+              "DocumentMoniker": "C:\\Users\\palumbo_f\\Desktop\\esercizi_c#\\Federica_Palumbo_esame\\Federica_Palumbo_esame\\Classi\\ResponseTicket.cs",
+              "RelativeDocumentMoniker": "Federica_Palumbo_esame\\Classi\\ResponseTicket.cs",
+              "ToolTip": "C:\\Users\\palumbo_f\\Desktop\\esercizi_c#\\Federica_Palumbo_esame\\Federica_Palumbo_esame\\Classi\\ResponseTicket.cs",
+              "RelativeToolTip": "Federica_Palumbo_esame\\Classi\\ResponseTicket.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-07T11:34:44.707Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ResponseCognome.cs",
+              "DocumentMoniker": "C:\\Users\\palumbo_f\\Desktop\\esercizi_c#\\Federica_Palumbo_esame\\Federica_Palumbo_esame\\Classi\\ResponseCognome.cs",
+              "RelativeDocumentMoniker": "Federica_Palumbo_esame\\Classi\\ResponseCognome.cs",
+              "ToolTip": "C:\\Users\\palumbo_f\\Desktop\\esercizi_c#\\Federica_Palumbo_esame\\Federica_Palumbo_esame\\Classi\\ResponseCognome.cs",
+              "RelativeToolTip": "Federica_Palumbo_esame\\Classi\\ResponseCognome.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-07T11:08:13.492Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ResponseListaTicketCliente.cs",
+              "DocumentMoniker": "C:\\Users\\palumbo_f\\Desktop\\esercizi_c#\\Federica_Palumbo_esame\\Federica_Palumbo_esame\\Classi\\ResponseListaTicketCliente.cs",
+              "RelativeDocumentMoniker": "Federica_Palumbo_esame\\Classi\\ResponseListaTicketCliente.cs",
+              "ToolTip": "C:\\Users\\palumbo_f\\Desktop\\esercizi_c#\\Federica_Palumbo_esame\\Federica_Palumbo_esame\\Classi\\ResponseListaTicketCliente.cs",
+              "RelativeToolTip": "Federica_Palumbo_esame\\Classi\\ResponseListaTicketCliente.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-07T11:19:19.793Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "ResponseInserisciTicket.cs",
+              "DocumentMoniker": "C:\\Users\\palumbo_f\\Desktop\\esercizi_c#\\Federica_Palumbo_esame\\Federica_Palumbo_esame\\Classi\\ResponseInserisciTicket.cs",
+              "RelativeDocumentMoniker": "Federica_Palumbo_esame\\Classi\\ResponseInserisciTicket.cs",
+              "ToolTip": "C:\\Users\\palumbo_f\\Desktop\\esercizi_c#\\Federica_Palumbo_esame\\Federica_Palumbo_esame\\Classi\\ResponseInserisciTicket.cs",
+              "RelativeToolTip": "Federica_Palumbo_esame\\Classi\\ResponseInserisciTicket.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-07T11:39:12.837Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "RequestEliminaTicket.cs",
+              "DocumentMoniker": "C:\\Users\\palumbo_f\\Desktop\\esercizi_c#\\Federica_Palumbo_esame\\Federica_Palumbo_esame\\Classi\\RequestEliminaTicket.cs",
+              "RelativeDocumentMoniker": "Federica_Palumbo_esame\\Classi\\RequestEliminaTicket.cs",
+              "ToolTip": "C:\\Users\\palumbo_f\\Desktop\\esercizi_c#\\Federica_Palumbo_esame\\Federica_Palumbo_esame\\Classi\\RequestEliminaTicket.cs",
+              "RelativeToolTip": "Federica_Palumbo_esame\\Classi\\RequestEliminaTicket.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-07T11:50:37.829Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ResponseCodiceFiscale.cs",
+              "DocumentMoniker": "C:\\Users\\palumbo_f\\Desktop\\esercizi_c#\\Federica_Palumbo_esame\\Federica_Palumbo_esame\\Classi\\ResponseCodiceFiscale.cs",
+              "RelativeDocumentMoniker": "Federica_Palumbo_esame\\Classi\\ResponseCodiceFiscale.cs",
+              "ToolTip": "C:\\Users\\palumbo_f\\Desktop\\esercizi_c#\\Federica_Palumbo_esame\\Federica_Palumbo_esame\\Classi\\ResponseCodiceFiscale.cs",
+              "RelativeToolTip": "Federica_Palumbo_esame\\Classi\\ResponseCodiceFiscale.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-07T14:19:14.011Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "RequestConteggioTicket.cs",
+              "DocumentMoniker": "C:\\Users\\palumbo_f\\Desktop\\esercizi_c#\\Federica_Palumbo_esame\\Federica_Palumbo_esame\\Classi\\RequestConteggioTicket.cs",
+              "RelativeDocumentMoniker": "Federica_Palumbo_esame\\Classi\\RequestConteggioTicket.cs",
+              "ToolTip": "C:\\Users\\palumbo_f\\Desktop\\esercizi_c#\\Federica_Palumbo_esame\\Federica_Palumbo_esame\\Classi\\RequestConteggioTicket.cs",
+              "RelativeToolTip": "Federica_Palumbo_esame\\Classi\\RequestConteggioTicket.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-07T11:58:41.394Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ResponseEliminaTicket.cs",
+              "DocumentMoniker": "C:\\Users\\palumbo_f\\Desktop\\esercizi_c#\\Federica_Palumbo_esame\\Federica_Palumbo_esame\\Classi\\ResponseEliminaTicket.cs",
+              "RelativeDocumentMoniker": "Federica_Palumbo_esame\\Classi\\ResponseEliminaTicket.cs",
+              "ToolTip": "C:\\Users\\palumbo_f\\Desktop\\esercizi_c#\\Federica_Palumbo_esame\\Federica_Palumbo_esame\\Classi\\ResponseEliminaTicket.cs",
+              "RelativeToolTip": "Federica_Palumbo_esame\\Classi\\ResponseEliminaTicket.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-07T11:52:21.611Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "RequestInserisciTicket.cs",
+              "DocumentMoniker": "C:\\Users\\palumbo_f\\Desktop\\esercizi_c#\\Federica_Palumbo_esame\\Federica_Palumbo_esame\\Classi\\RequestInserisciTicket.cs",
+              "RelativeDocumentMoniker": "Federica_Palumbo_esame\\Classi\\RequestInserisciTicket.cs",
+              "ToolTip": "C:\\Users\\palumbo_f\\Desktop\\esercizi_c#\\Federica_Palumbo_esame\\Federica_Palumbo_esame\\Classi\\RequestInserisciTicket.cs",
+              "RelativeToolTip": "Federica_Palumbo_esame\\Classi\\RequestInserisciTicket.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-07T11:38:31.424Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "RequestAggiornaTicket.cs",
+              "DocumentMoniker": "C:\\Users\\palumbo_f\\Desktop\\esercizi_c#\\Federica_Palumbo_esame\\Federica_Palumbo_esame\\Classi\\RequestAggiornaTicket.cs",
+              "RelativeDocumentMoniker": "Federica_Palumbo_esame\\Classi\\RequestAggiornaTicket.cs",
+              "ToolTip": "C:\\Users\\palumbo_f\\Desktop\\esercizi_c#\\Federica_Palumbo_esame\\Federica_Palumbo_esame\\Classi\\RequestAggiornaTicket.cs",
+              "RelativeToolTip": "Federica_Palumbo_esame\\Classi\\RequestAggiornaTicket.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-07T11:43:22.413Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ResponseAggiornaTicket.cs",
+              "DocumentMoniker": "C:\\Users\\palumbo_f\\Desktop\\esercizi_c#\\Federica_Palumbo_esame\\Federica_Palumbo_esame\\Classi\\ResponseAggiornaTicket.cs",
+              "RelativeDocumentMoniker": "Federica_Palumbo_esame\\Classi\\ResponseAggiornaTicket.cs",
+              "ToolTip": "C:\\Users\\palumbo_f\\Desktop\\esercizi_c#\\Federica_Palumbo_esame\\Federica_Palumbo_esame\\Classi\\ResponseAggiornaTicket.cs",
+              "RelativeToolTip": "Federica_Palumbo_esame\\Classi\\ResponseAggiornaTicket.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-07T11:44:09.484Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "ResponseInserisciCliente.cs",
+              "DocumentMoniker": "C:\\Users\\palumbo_f\\Desktop\\esercizi_c#\\Federica_Palumbo_esame\\Federica_Palumbo_esame\\Classi\\ResponseInserisciCliente.cs",
+              "RelativeDocumentMoniker": "Federica_Palumbo_esame\\Classi\\ResponseInserisciCliente.cs",
+              "ToolTip": "C:\\Users\\palumbo_f\\Desktop\\esercizi_c#\\Federica_Palumbo_esame\\Federica_Palumbo_esame\\Classi\\ResponseInserisciCliente.cs",
+              "RelativeToolTip": "Federica_Palumbo_esame\\Classi\\ResponseInserisciCliente.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-07T09:39:03.993Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "RequestEliminaCliente.cs",
+              "DocumentMoniker": "C:\\Users\\palumbo_f\\Desktop\\esercizi_c#\\Federica_Palumbo_esame\\Federica_Palumbo_esame\\Classi\\RequestEliminaCliente.cs",
+              "RelativeDocumentMoniker": "Federica_Palumbo_esame\\Classi\\RequestEliminaCliente.cs",
+              "ToolTip": "C:\\Users\\palumbo_f\\Desktop\\esercizi_c#\\Federica_Palumbo_esame\\Federica_Palumbo_esame\\Classi\\RequestEliminaCliente.cs",
+              "RelativeToolTip": "Federica_Palumbo_esame\\Classi\\RequestEliminaCliente.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-07T10:42:34.362Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "ResponseCliente.cs",
+              "DocumentMoniker": "C:\\Users\\palumbo_f\\Desktop\\esercizi_c#\\Federica_Palumbo_esame\\Federica_Palumbo_esame\\Classi\\ResponseCliente.cs",
+              "RelativeDocumentMoniker": "Federica_Palumbo_esame\\Classi\\ResponseCliente.cs",
+              "ToolTip": "C:\\Users\\palumbo_f\\Desktop\\esercizi_c#\\Federica_Palumbo_esame\\Federica_Palumbo_esame\\Classi\\ResponseCliente.cs",
+              "RelativeToolTip": "Federica_Palumbo_esame\\Classi\\ResponseCliente.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-07T09:27:17.25Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "RequestInserisciCliente.cs",
+              "DocumentMoniker": "C:\\Users\\palumbo_f\\Desktop\\esercizi_c#\\Federica_Palumbo_esame\\Federica_Palumbo_esame\\Classi\\RequestInserisciCliente.cs",
+              "RelativeDocumentMoniker": "Federica_Palumbo_esame\\Classi\\RequestInserisciCliente.cs",
+              "ToolTip": "C:\\Users\\palumbo_f\\Desktop\\esercizi_c#\\Federica_Palumbo_esame\\Federica_Palumbo_esame\\Classi\\RequestInserisciCliente.cs",
+              "RelativeToolTip": "Federica_Palumbo_esame\\Classi\\RequestInserisciCliente.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-07T09:46:32.941Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "ResponseNumeroClientiPerProvincia.cs",
+              "DocumentMoniker": "C:\\Users\\palumbo_f\\Desktop\\esercizi_c#\\Federica_Palumbo_esame\\Federica_Palumbo_esame\\Classi\\ResponseNumeroClientiPerProvincia.cs",
+              "RelativeDocumentMoniker": "Federica_Palumbo_esame\\Classi\\ResponseNumeroClientiPerProvincia.cs",
+              "ToolTip": "C:\\Users\\palumbo_f\\Desktop\\esercizi_c#\\Federica_Palumbo_esame\\Federica_Palumbo_esame\\Classi\\ResponseNumeroClientiPerProvincia.cs",
+              "RelativeToolTip": "Federica_Palumbo_esame\\Classi\\ResponseNumeroClientiPerProvincia.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-07T11:12:51.081Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "ResponseEliminaCliente.cs",
+              "DocumentMoniker": "C:\\Users\\palumbo_f\\Desktop\\esercizi_c#\\Federica_Palumbo_esame\\Federica_Palumbo_esame\\Classi\\ResponseEliminaCliente.cs",
+              "RelativeDocumentMoniker": "Federica_Palumbo_esame\\Classi\\ResponseEliminaCliente.cs",
+              "ToolTip": "C:\\Users\\palumbo_f\\Desktop\\esercizi_c#\\Federica_Palumbo_esame\\Federica_Palumbo_esame\\Classi\\ResponseEliminaCliente.cs",
+              "RelativeToolTip": "Federica_Palumbo_esame\\Classi\\ResponseEliminaCliente.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-07T10:39:47.78Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "RequestAggiornaCliente.cs",
+              "DocumentMoniker": "C:\\Users\\palumbo_f\\Desktop\\esercizi_c#\\Federica_Palumbo_esame\\Federica_Palumbo_esame\\Classi\\RequestAggiornaCliente.cs",
+              "RelativeDocumentMoniker": "Federica_Palumbo_esame\\Classi\\RequestAggiornaCliente.cs",
+              "ToolTip": "C:\\Users\\palumbo_f\\Desktop\\esercizi_c#\\Federica_Palumbo_esame\\Federica_Palumbo_esame\\Classi\\RequestAggiornaCliente.cs",
+              "RelativeToolTip": "Federica_Palumbo_esame\\Classi\\RequestAggiornaCliente.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-07T10:19:26.629Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Cliente.cs",
+              "DocumentMoniker": "C:\\Users\\palumbo_f\\Desktop\\esercizi_c#\\Federica_Palumbo_esame\\Federica_Palumbo_esame\\Classi\\Cliente.cs",
+              "RelativeDocumentMoniker": "Federica_Palumbo_esame\\Classi\\Cliente.cs",
+              "ToolTip": "C:\\Users\\palumbo_f\\Desktop\\esercizi_c#\\Federica_Palumbo_esame\\Federica_Palumbo_esame\\Classi\\Cliente.cs",
+              "RelativeToolTip": "Federica_Palumbo_esame\\Classi\\Cliente.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-07T08:52:30.232Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "ResponseAggiornaCliente.cs",
+              "DocumentMoniker": "C:\\Users\\palumbo_f\\Desktop\\esercizi_c#\\Federica_Palumbo_esame\\Federica_Palumbo_esame\\Classi\\ResponseAggiornaCliente.cs",
+              "RelativeDocumentMoniker": "Federica_Palumbo_esame\\Classi\\ResponseAggiornaCliente.cs",
+              "ToolTip": "C:\\Users\\palumbo_f\\Desktop\\esercizi_c#\\Federica_Palumbo_esame\\Federica_Palumbo_esame\\Classi\\ResponseAggiornaCliente.cs",
+              "RelativeToolTip": "Federica_Palumbo_esame\\Classi\\ResponseAggiornaCliente.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-07T10:09:27.803Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "WeatherForecastController.cs",
+              "DocumentMoniker": "C:\\Users\\palumbo_f\\Desktop\\esercizi_c#\\Federica_Palumbo_esame\\Federica_Palumbo_esame\\Controllers\\WeatherForecastController.cs",
+              "RelativeDocumentMoniker": "Federica_Palumbo_esame\\Controllers\\WeatherForecastController.cs",
+              "ToolTip": "C:\\Users\\palumbo_f\\Desktop\\esercizi_c#\\Federica_Palumbo_esame\\Federica_Palumbo_esame\\Controllers\\WeatherForecastController.cs",
+              "RelativeToolTip": "Federica_Palumbo_esame\\Controllers\\WeatherForecastController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-06T20:44:22.27Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "Federica_Palumbo_esame.csproj",
+              "DocumentMoniker": "C:\\Users\\palumbo_f\\Desktop\\esercizi_c#\\Federica_Palumbo_esame\\Federica_Palumbo_esame\\Federica_Palumbo_esame.csproj",
+              "RelativeDocumentMoniker": "Federica_Palumbo_esame\\Federica_Palumbo_esame.csproj",
+              "ToolTip": "C:\\Users\\palumbo_f\\Desktop\\esercizi_c#\\Federica_Palumbo_esame\\Federica_Palumbo_esame\\Federica_Palumbo_esame.csproj",
+              "RelativeToolTip": "Federica_Palumbo_esame\\Federica_Palumbo_esame.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-01-06T20:46:25.227Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "WeatherForecast.cs",
+              "DocumentMoniker": "C:\\Users\\palumbo_f\\Desktop\\esercizi_c#\\Federica_Palumbo_esame\\Federica_Palumbo_esame\\WeatherForecast.cs",
+              "RelativeDocumentMoniker": "Federica_Palumbo_esame\\WeatherForecast.cs",
+              "ToolTip": "C:\\Users\\palumbo_f\\Desktop\\esercizi_c#\\Federica_Palumbo_esame\\Federica_Palumbo_esame\\WeatherForecast.cs",
+              "RelativeToolTip": "Federica_Palumbo_esame\\WeatherForecast.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-06T20:43:19.082Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
